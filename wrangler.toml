@@ -1,0 +1,9 @@
+name = "swap-coffee-ultimate"
+type = "javascript"
+account_id = ""
+workers_dev = true
+main = "dist/index.js"
+pages_build_output_dir = "dist"
+
+[env.production]
+name = "swap-coffee-ultimate-prod"
